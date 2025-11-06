@@ -18,7 +18,7 @@ if (isset($_SESSION['usuario'])) {
         .erro { color: red; }
     </style>
 </head>
-<body>
+<body> 
     <div class="login-box">
         <h2>Login Academia</h2>
         <?php if (isset($_GET['erro'])): ?>
@@ -38,3 +38,4 @@ if (isset($_SESSION['usuario'])) {
     </div>
 </body>
 </html>
+//
